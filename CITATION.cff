@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reuse this code, please cite it as below."
+title: "EDIH Corsica.ai — 02 Optical fruit sorting with vision and AI: labeling and training (tri optique de fruits par vision et IA : étiquetage et entraînement)"
+authors:
+  - name: "EDIH Corsica.ai"
+  - name: "Aflokkat-MIRA"
+license: EUPL-1.2
+repository-code: "https://github.com/EDIHCorsica-ai/2026-tri-optique-vision"
+version: "1.0.0"
+date-released: "2026-12-14"
+# doi: 10.5281/zenodo.XXXXXXX
+keywords:
+  - optical sorting
+  - computer vision
+  - data labeling
+  - sequence alignment
+  - PyTorch
+  - ONNX
+  - EDIH
+  - Digital Europe

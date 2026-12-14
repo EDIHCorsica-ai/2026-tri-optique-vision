@@ -1,0 +1,47 @@
+# Secrets et configuration locale
+.env
+.env.*
+*.key
+*.pem
+secrets/
+config.local.*
+.dvc/config.local
+
+# Données (ne jamais publier de données client)
+data/raw/
+data/private/
+images/
+images_roi/
+*.csv
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.avi
+
+# Sorties d'entraînement (poids, probabilités, fixtures issues de données client)
+training/runs/
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Systèmes
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

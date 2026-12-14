@@ -1,0 +1,46 @@
+[project]
+name = "tri-optique-entrainement"
+version = "1.0.0"
+description = "Étiquetage, appariement Haut/Bas et entraînement du classifieur de fruits à deux vues (tri optique)"
+readme = "README.md"
+license = "EUPL-1.2"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "pillow>=10.0",
+    "torch>=2.3",
+    "torchvision>=0.18",
+    "onnx>=1.16",
+    "onnxruntime>=1.18",
+    "streamlit>=1.40",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false
+
+# PyTorch CPU sous Linux (CI, serveurs sans GPU) : évite de télécharger les bibliothèques CUDA.
+# Sur macOS, la roue PyPI standard est déjà CPU/MPS.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["training", "labeling_tool"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
