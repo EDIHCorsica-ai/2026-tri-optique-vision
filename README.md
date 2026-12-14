@@ -1,8 +1,8 @@
 # 02 — Optical sorting by computer vision
 
-> **Publication in progress.** This repository is part of the [EDIH Corsica.ai public code canon](https://github.com/EDIHCorsica-ai/canon) (deliverable D3.5). Its content will be added as soon as it is received from the provider, under the canon's publication rules: synthetic demonstration data only, no beneficiary data, no trade secrets, licence EUPL-1.2.
+> **Example 02 is published in [`2026-tri-optique-vision-application`](https://github.com/EDIHCorsica-ai/2026-tri-optique-vision-application)**: the embedded sorting application (Rust) released by Aflokkat-MIRA, with its model card, datasheet and tests on synthetic data. This repository only redirects to it.
 
-Planned content: generic skeleton for extracting images from video, fine-tuning a pre-trained MobileNetV3-Small, combined decision on two views, evaluation scripts and ONNX export, with a demonstration set drawn from Fruits-360 (CROC project, Aflokkat-MIRA).
+Part of the [EDIH Corsica.ai public code canon](https://github.com/EDIHCorsica-ai/canon) (deliverable D3.5).
 
 ## Funding
 
