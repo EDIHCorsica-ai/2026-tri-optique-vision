@@ -8,7 +8,6 @@ license: EUPL-1.2
 repository-code: "https://github.com/EDIHCorsica-ai/2026-tri-optique-vision"
 version: "1.0.0"
 date-released: "2026-12-14"
-# doi: 10.5281/zenodo.XXXXXXX
 keywords:
   - optical sorting
   - computer vision

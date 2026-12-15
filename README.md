@@ -132,7 +132,7 @@ This project has received funding from the European Union's Digital Europe Progr
 
 ## Citer ce dépôt
 
-Voir [`CITATION.cff`](CITATION.cff) — DOI Zenodo : [à ajouter à la version 1.0].
+Voir [`CITATION.cff`](CITATION.cff).
 
 ---
 
